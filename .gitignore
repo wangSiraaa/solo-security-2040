@@ -3,3 +3,6 @@ __pycache__/
 *.db-*
 packages.json
 inventory.json
+ledger.json
+*.ledger.json
+safe-issuance-demo/
